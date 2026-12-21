@@ -197,10 +197,10 @@ There is no in-app backup machinery in v1.
 
 | artifact | pin |
 |---|---|
-| MongrelDB engine/server | `v0.67.0` |
-| `@visorcraft/mongreldb` | `0.67.0` |
-| `@visorcraft/mongreldb-kit` | `0.67.0` |
-| `ghcr.io/visorcraft/mongreldb-server` | `v0.67.0` |
+| MongrelDB engine/server | `v0.70.4` |
+| `@visorcraft/mongreldb` | `0.70.4` |
+| `@visorcraft/mongreldb-kit` | `0.70.4` |
+| `ghcr.io/visorcraft/mongreldb-server` | `v0.70.4` |
 
 ## Development
 
